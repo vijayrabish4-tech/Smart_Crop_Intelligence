@@ -1,0 +1,12 @@
+
+Temperature,Humidity,Rainfall,Nitrogen,Phosphorus,Potassium,pH,Crop
+25,80,200,90,42,43,6.5,Rice
+30,65,150,60,35,40,6.8,Wheat
+28,70,180,80,40,45,6.2,Maize
+35,55,100,50,30,35,7.0,Cotton
+32,60,120,70,45,50,6.7,Sugarcane
+24,85,220,95,45,42,6.3,Rice
+29,68,160,65,38,42,6.6,Wheat
+27,75,190,85,42,48,6.4,Maize
+34,58,110,55,32,38,7.1,Cotton
+31,62,130,75,48,52,6.8,Sugarcane

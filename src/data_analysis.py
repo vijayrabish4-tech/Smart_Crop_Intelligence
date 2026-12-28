@@ -1,0 +1,20 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+df = pd.read_csv("dataset/cleaned_crop_data.csv")
+print("CROP DATA ANALYSIS")
+print("------------------")
+print("\nCrop Count:")
+print(df["Crop"].value_counts())
+plt.figure(figsize=(8, 5))
+plt.hist(df["Temperature"], bins=5)
+plt.title("Temperature Distribution")
+plt.xlabel("Temperature")
+plt.ylabel("Frequency")
+plt.show()
+plt.figure(figsize=(8, 5))
+sns.countplot(data=df, x="Crop")
+plt.title("Crop Distribution")
+plt.xticks(rotation=30)
+plt.show()
+print("\nData Analysis Completed!")

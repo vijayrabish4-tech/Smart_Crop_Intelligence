@@ -33,6 +33,9 @@ The system uses a Random Forest Classifier and Streamlit to provide crop predict
 7. PDF Report Download
 8. CSV History Download
 
+## 🖥️ Application Dashboard
+
+![Smart Crop Intelligence Dashboard](images/dashboard.png)
 ## 📂 Project Structure
 
 ```text

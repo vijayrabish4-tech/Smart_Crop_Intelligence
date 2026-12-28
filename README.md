@@ -114,3 +114,18 @@ This project is an academic prototype developed using a small sample dataset for
 
 ## 👨‍💻 Developed By
 Computer Science and Engineering Students
+
+## 🚀 Future Enhancements
+
+- Integration with real-time weather APIs.
+- Soil sensor data integration using IoT.
+- Support for more crop varieties.
+- Advanced Machine Learning models.
+- Multilingual user interface.
+- Real-time agricultural recommendations.
+
+## 🎓 Project Type
+Academic Mini Project
+
+## 📌 Project Status
+Completed - Working Prototype
